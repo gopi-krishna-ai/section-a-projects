@@ -8,7 +8,7 @@
 ![GitHub Stars](https://img.shields.io/github/stars/gopi-krishna-ai/AgriMitra-AI?style=for-the-badge&logo=github)
 ![Live Deployment](https://img.shields.io/badge/Live%20Demo-Online-success?style=for-the-badge&logo=githubpages)
 
-### **Smart Agriculture Advisory, Disease Detection & Farmer Marketplace**
+### **Multilingual AI Crop & Fertilizer Recommendation + Farmer Marketplace**
 
 🌐 **[Launch Live Web Demo](https://gopi-krishna-ai.github.io/AgriMitra-AI/)** &nbsp;|&nbsp; 📁 **[Explore All 22 Projects](https://gopi-krishna-ai.github.io/section-a-projects/)** &nbsp;|&nbsp; 📄 **[Documentation](#table-of-contents)**
 
@@ -30,7 +30,7 @@
 ---
 
 ## 🚀 Executive Overview
-Comprehensive agritech portal offering automated crop disease diagnosis, localized weather-informed planting advice, yield optimization, and a direct farm-to-consumer e-commerce marketplace.
+Multilingual agritech web application (`en`, `kn`, `hi`, `te`, `ta`) combining Random Forest **Crop Recommendation** (22 crop classes, **99.55%** held-out accuracy across 2,200 soil/climate samples) and **Fertilizer Recommendation** (7 fertilizer grades) with a curated agricultural Q&A assistant (`assistant.py`) and an SQLAlchemy farmer marketplace for seeds and fertilizers.
 
 This project is part of the **Applied AI & Full-Stack Engineering Portfolio** developed by [Gopi Krishna N](https://github.com/gopi-krishna-ai), engineered with enterprise-ready software architecture, real datasets, and modular maintainability.
 
@@ -64,9 +64,9 @@ flowchart TD
 ---
 
 ## 📊 Measured Performance & Metrics
-- **Performance Benchmark**: Integrated multi-crop disease classification and dynamic multi-seller farmer product marketplace.
-- **Inference Latency**: Sub-100ms response time on standard cloud compute instances.
-- **Reliability**: Validated against edge-case inputs with comprehensive error-handling guards.
+- **Crop Recommendation**: `99.55%` accuracy on 440 held-out test rows across 22 crop classes (`2,200` total samples, Random Forest).
+- **Fertilizer Recommendation**: `100%` on 20 held-out test rows across 7 fertilizer grades (`Urea`, `DAP`, `28-28`, `14-35-14`, `20-20`, `17-17-17`, `10-26-26`).
+- **Multilingual & Marketplace**: Supports 5 languages (`en`, `kn`, `hi`, `te`, `ta`) with SQLite order, user, and prediction history persistence.
 
 ---
 
@@ -74,13 +74,11 @@ flowchart TD
 
 | Technology | Purpose |
 |---|---|
-| **Python** | Core component in system architecture |
-| **Flask** | Core component in system architecture |
-| **Computer Vision** | Core component in system architecture |
-| **Weather API** | Core component in system architecture |
-| **SQLite** | Core component in system architecture |
-| **HTML5/CSS3** | Core component in system architecture |
-| **JavaScript** | Core component in system architecture |
+| **Python & Flask** | Application backend, routing, and SQLAlchemy ORM |
+| **Scikit-Learn** | Random Forest crop & fertilizer prediction pipelines |
+| **SQLite** | Users, farmer products, orders, and prediction history |
+| **deep-translator** | Multilingual support across EN, KN, HI, TE, and TA |
+| **HTML5/CSS3 & JS** | Responsive dashboard, marketplace, and interactive charts |
 
 ---
 
